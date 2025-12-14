@@ -1,0 +1,358 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{37B0451C-CACD-430D-952D-A9F80EBD0E36}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>Ветстанция</RootNamespace>
+    <AssemblyName>Ветстанция</AssemblyName>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <Deterministic>true</Deterministic>
+    <IsWebBootstrapper>false</IsWebBootstrapper>
+    <PublishUrl>publish\</PublishUrl>
+    <Install>true</Install>
+    <InstallFrom>Disk</InstallFrom>
+    <UpdateEnabled>false</UpdateEnabled>
+    <UpdateMode>Foreground</UpdateMode>
+    <UpdateInterval>7</UpdateInterval>
+    <UpdateIntervalUnits>Days</UpdateIntervalUnits>
+    <UpdatePeriodically>false</UpdatePeriodically>
+    <UpdateRequired>false</UpdateRequired>
+    <MapFileExtensions>true</MapFileExtensions>
+    <ApplicationRevision>0</ApplicationRevision>
+    <ApplicationVersion>1.0.0.%2a</ApplicationVersion>
+    <UseApplicationTrust>false</UseApplicationTrust>
+    <BootstrapperEnabled>true</BootstrapperEnabled>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup>
+    <ApplicationIcon>cat_animal_icon_141842_1.ico</ApplicationIcon>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="FastReport, Version=2020.3.2.0, Culture=neutral, PublicKeyToken=db7e5ce63278458c, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\..\..\..\..\..\Program Files (x86)\FastReports\FastReport.Net Trial\FastReport.dll</HintPath>
+    </Reference>
+    <Reference Include="FastReport.Bars, Version=2020.3.2.0, Culture=neutral, PublicKeyToken=db7e5ce63278458c, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\..\..\..\..\..\Program Files (x86)\FastReports\FastReport.Net Trial\FastReport.Bars.dll</HintPath>
+    </Reference>
+    <Reference Include="FastReport.Compat, Version=2020.3.2.0, Culture=neutral, PublicKeyToken=406e1f4c3c8ef97e, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\..\..\..\..\..\Program Files (x86)\FastReports\FastReport.Net Trial\FastReport.Compat.dll</HintPath>
+    </Reference>
+    <Reference Include="FastReport.DataVisualization, Version=2020.3.1.0, Culture=neutral, PublicKeyToken=5ceb240df42bf6e8, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\..\..\..\..\..\Program Files (x86)\FastReports\FastReport.Net Trial\FastReport.DataVisualization.dll</HintPath>
+    </Reference>
+    <Reference Include="FastReport.Editor, Version=2020.3.2.0, Culture=neutral, PublicKeyToken=db7e5ce63278458c, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\..\..\..\..\..\Program Files (x86)\FastReports\FastReport.Net Trial\FastReport.Editor.dll</HintPath>
+    </Reference>
+    <Reference Include="FastReport.Install">
+      <HintPath>..\..\..\..\..\..\..\Program Files (x86)\FastReports\FastReport.Net Trial\FastReport.Install.dll</HintPath>
+    </Reference>
+    <Reference Include="microsoft.office.interop.excel, Version=15.0.0.0, Culture=neutral, PublicKeyToken=71e9bce111e9429c, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <EmbedInteropTypes>True</EmbedInteropTypes>
+      <HintPath>bin\Debug\microsoft.office.interop.excel.dll</HintPath>
+    </Reference>
+    <Reference Include="microsoft.office.interop.word, Version=15.0.0.0, Culture=neutral, PublicKeyToken=71e9bce111e9429c, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <EmbedInteropTypes>True</EmbedInteropTypes>
+      <HintPath>bin\Debug\microsoft.office.interop.word.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.Configuration" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="AddPostav.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="AddPostav.Designer.cs">
+      <DependentUpon>AddPostav.cs</DependentUpon>
+    </Compile>
+    <Compile Include="AddRashodPreparat.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="AddRashodPreparat.Designer.cs">
+      <DependentUpon>AddRashodPreparat.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HistoryOffs.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HistoryOffs.Designer.cs">
+      <DependentUpon>HistoryOffs.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HistoryPostav.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HistoryPostav.Designer.cs">
+      <DependentUpon>HistoryPostav.cs</DependentUpon>
+    </Compile>
+    <Compile Include="SpravPreparat.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="SpravPreparat.Designer.cs">
+      <DependentUpon>SpravPreparat.cs</DependentUpon>
+    </Compile>
+    <Compile Include="SpravTypePreparat.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="SpravTypePreparat.Designer.cs">
+      <DependentUpon>SpravTypePreparat.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Diagnoses.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Diagnoses.Designer.cs">
+      <DependentUpon>Diagnoses.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form1.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form1.Designer.cs">
+      <DependentUpon>Form1.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form2.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form2.Designer.cs">
+      <DependentUpon>Form2.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form3.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form3.Designer.cs">
+      <DependentUpon>Form3.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form4.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form4.Designer.cs">
+      <DependentUpon>Form4.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Journal_A.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Journal_A.Designer.cs">
+      <DependentUpon>Journal_A.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Journal_Pr.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Journal_Pr.Designer.cs">
+      <DependentUpon>Journal_Pr.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Karta.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Karta.Designer.cs">
+      <DependentUpon>Karta.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Sklad.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Sklad.Designer.cs">
+      <DependentUpon>Sklad.cs</DependentUpon>
+    </Compile>
+    <Compile Include="SpravAnimalBreeds.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="SpravAnimalBreeds.Designer.cs">
+      <DependentUpon>SpravAnimalBreeds.cs</DependentUpon>
+    </Compile>
+    <Compile Include="SpravManufactures.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="SpravManufactures.Designer.cs">
+      <DependentUpon>SpravManufactures.cs</DependentUpon>
+    </Compile>
+    <Compile Include="SpravPostav.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="SpravPostav.Designer.cs">
+      <DependentUpon>SpravPostav.cs</DependentUpon>
+    </Compile>
+    <Compile Include="SpravTypeAnimals.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="SpravTypeAnimals.Designer.cs">
+      <DependentUpon>SpravTypeAnimals.cs</DependentUpon>
+    </Compile>
+    <Compile Include="VetDataSet.cs">
+      <DependentUpon>VetDataSet.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="VetDataSet.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>VetDataSet.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="Vhod.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Vhod.Designer.cs">
+      <DependentUpon>Vhod.cs</DependentUpon>
+    </Compile>
+    <EmbeddedResource Include="AddPostav.resx">
+      <DependentUpon>AddPostav.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="AddRashodPreparat.resx">
+      <DependentUpon>AddRashodPreparat.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="HistoryOffs.resx">
+      <DependentUpon>HistoryOffs.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="HistoryPostav.resx">
+      <DependentUpon>HistoryPostav.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SpravPreparat.resx">
+      <DependentUpon>SpravPreparat.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SpravTypePreparat.resx">
+      <DependentUpon>SpravTypePreparat.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Diagnoses.resx">
+      <DependentUpon>Diagnoses.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form1.resx">
+      <DependentUpon>Form1.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form2.resx">
+      <DependentUpon>Form2.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form3.resx">
+      <DependentUpon>Form3.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form4.resx">
+      <DependentUpon>Form4.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Journal_A.resx">
+      <DependentUpon>Journal_A.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Journal_Pr.resx">
+      <DependentUpon>Journal_Pr.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Karta.resx">
+      <DependentUpon>Karta.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <EmbeddedResource Include="Sklad.resx">
+      <DependentUpon>Sklad.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SpravAnimalBreeds.resx">
+      <DependentUpon>SpravAnimalBreeds.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SpravManufactures.resx">
+      <DependentUpon>SpravManufactures.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SpravPostav.resx">
+      <DependentUpon>SpravPostav.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SpravTypeAnimals.resx">
+      <DependentUpon>SpravTypeAnimals.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Vhod.resx">
+      <DependentUpon>Vhod.cs</DependentUpon>
+    </EmbeddedResource>
+    <None Include="App1.config" />
+    <None Include="packages.config" />
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+    <None Include="VetDataSet.xsc">
+      <DependentUpon>VetDataSet.xsd</DependentUpon>
+    </None>
+    <None Include="VetDataSet.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>VetDataSet.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="VetDataSet.xss">
+      <DependentUpon>VetDataSet.xsd</DependentUpon>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\blue-veterinarian-background-and-pets-silhouettes-vector-4162782.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\bRNtUUyjESc.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Безымянный3.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\1тт.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <BootstrapperPackage Include=".NETFramework,Version=v4.7.2">
+      <Visible>False</Visible>
+      <ProductName>Microsoft .NET Framework 4.7.2 %28x86 и x64%29</ProductName>
+      <Install>true</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Net.Framework.3.5.SP1">
+      <Visible>False</Visible>
+      <ProductName>.NET Framework 3.5 SP1</ProductName>
+      <Install>false</Install>
+    </BootstrapperPackage>
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="cat_animal_icon_141842_1.ico" />
+    <None Include="Resources\ветеринарный-значок-с-юбимчиком-34464643.jpg" />
+    <None Include="Resources\три_точки_2.png" />
+    <None Include="Resources\три_точки.png" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>
